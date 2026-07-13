@@ -1,0 +1,7 @@
+{
+  "name": "miNuevaApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
